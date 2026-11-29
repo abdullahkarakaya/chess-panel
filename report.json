@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:09:33",
+ "generated": "2026-11-29T23:01:08",
  "games": 1000,
  "total_games": 1000,
  "username": "a_karakaya",
@@ -7,20 +7,20 @@
  "main_time_control": "600",
  "main_time_class": "rapid",
  "results": {
-  "black": {
-   "loss": 243,
-   "win": 239,
-   "draw": 18
-  },
-  "all": {
-   "loss": 469,
-   "win": 480,
-   "draw": 51
-  },
   "white": {
-   "win": 241,
+   "win": 242,
    "loss": 226,
    "draw": 33
+  },
+  "all": {
+   "win": 481,
+   "loss": 468,
+   "draw": 51
+  },
+  "black": {
+   "win": 239,
+   "loss": 242,
+   "draw": 18
   }
  },
  "avg_accuracy": 87.4,
@@ -32,14 +32,14 @@
  "missed_per_game": 0.6,
  "phases": {
   "opening": {
-   "moves": 11894,
+   "moves": 11898,
    "accuracy": 88.5,
    "blunder_rate": 1.6,
-   "mistake_rate": 1.6,
+   "mistake_rate": 1.7,
    "share_of_blunders": 17.5
   },
   "middlegame": {
-   "moves": 14130,
+   "moves": 14161,
    "accuracy": 84.8,
    "blunder_rate": 4.6,
    "mistake_rate": 3.2,
@@ -74,13 +74,13 @@
   },
   {
    "bucket": "3 dk-6 dk",
-   "moves": 6364,
-   "accuracy": 90.4,
+   "moves": 6382,
+   "accuracy": 90.5,
    "blunder_rate": 3.2
   },
   {
    "bucket": "6 dk+",
-   "moves": 27797,
+   "moves": 27814,
    "accuracy": 87.1,
    "blunder_rate": 3.0
   }
@@ -88,39 +88,39 @@
  "think_time": [
   {
    "bucket": "<3 sn",
-   "moves": 9572,
+   "moves": 9581,
    "blunder_rate": 2.5,
    "mistake_rate": 1.4
   },
   {
    "bucket": "3 sn-10 sn",
-   "moves": 8774,
+   "moves": 8791,
    "blunder_rate": 3.8,
    "mistake_rate": 2.8
   },
   {
    "bucket": "10 sn-30 sn",
-   "moves": 4915,
+   "moves": 4917,
    "blunder_rate": 5.5,
    "mistake_rate": 4.0
   },
   {
    "bucket": "30 sn-1 dk",
-   "moves": 770,
+   "moves": 772,
    "blunder_rate": 6.6,
    "mistake_rate": 4.0
   },
   {
    "bucket": "1 dk+",
-   "moves": 142,
+   "moves": 143,
    "blunder_rate": 5.6,
-   "mistake_rate": 8.5
+   "mistake_rate": 8.4
   }
  ],
  "timeout_losses": 13,
  "conversion": {
-  "winning_games": 567,
-  "won": 446,
+  "winning_games": 568,
+  "won": 447,
   "drawn": 27,
   "lost": 94,
   "lost_on_time": 7,
@@ -128,11 +128,11 @@
  },
  "comeback": {
   "losing_games": 688,
-  "saved": 225,
-  "rate": 32.7
+  "saved": 226,
+  "rate": 32.8
  },
  "loss_reasons": {
-  "terk": 367,
+  "terk": 366,
   "mat": 88,
   "süre": 13,
   "bırakma": 1
@@ -146,7 +146,7 @@
   {
    "bucket": "±100",
    "games": 999,
-   "score": 50.5
+   "score": 50.6
   }
  ],
  "openings": [
@@ -291,16 +291,6 @@
    "opening_blunders_per_game": 0.21
   },
   {
-   "color": "black",
-   "opening": "Queens Gambit Declined Marshall Defense",
-   "games": 23,
-   "score": 63.0,
-   "win": 14,
-   "loss": 8,
-   "accuracy": 86.1,
-   "opening_blunders_per_game": 0.57
-  },
-  {
    "color": "white",
    "opening": "Pirc Defense",
    "games": 22,
@@ -309,6 +299,16 @@
    "loss": 11,
    "accuracy": 87.8,
    "opening_blunders_per_game": 0.18
+  },
+  {
+   "color": "black",
+   "opening": "Queens Gambit Declined Marshall Defense",
+   "games": 22,
+   "score": 65.9,
+   "win": 14,
+   "loss": 7,
+   "accuracy": 86.3,
+   "opening_blunders_per_game": 0.55
   },
   {
    "color": "black",
@@ -424,10 +424,10 @@
  "monthly": [
   {
    "month": "2026-07",
-   "games": 154,
+   "games": 153,
    "rating_end": 1423,
    "accuracy": 87.5,
-   "score": 49.0,
+   "score": 49.3,
    "blunders_per_game": 1.18
   },
   {
@@ -456,10 +456,10 @@
   },
   {
    "month": "2026-11",
-   "games": 140,
-   "rating_end": 1516,
-   "accuracy": 88.0,
-   "score": 51.8,
+   "games": 141,
+   "rating_end": 1524,
+   "accuracy": 87.9,
+   "score": 52.1,
    "blunders_per_game": 1.11
   }
  ],
@@ -987,10 +987,10 @@
   {
    "motif": "unpunished",
    "name": "Rakibin hatasını cezalandırmadı",
-   "count": 344,
-   "per_100": 34.4,
+   "count": 346,
+   "per_100": 34.6,
    "in_lost_games": 124,
-   "cost": 12056
+   "cost": 12122
   },
   {
    "motif": "wasted_advantage",
@@ -1003,18 +1003,18 @@
   {
    "motif": "allowed_tactic",
    "name": "Rakibin tehdidini / kombinezonunu görmedi",
-   "count": 232,
-   "per_100": 23.2,
-   "in_lost_games": 129,
-   "cost": 8845
+   "count": 231,
+   "per_100": 23.1,
+   "in_lost_games": 128,
+   "cost": 8814
   },
   {
    "motif": "positional",
    "name": "Pozisyonel / uzun vadeli hata",
-   "count": 328,
-   "per_100": 32.8,
+   "count": 329,
+   "per_100": 32.9,
    "in_lost_games": 147,
-   "cost": 7959
+   "cost": 7989
   },
   {
    "motif": "allowed_fork",
@@ -1589,14 +1589,14 @@
  "progress": {
   "time_control": "600",
   "recent_days": 14,
-  "recent_label": "15 Kas – 28 Kas",
-  "recent_games": 65,
-  "base_games": 906,
+  "recent_label": "16 Kas – 29 Kas",
+  "recent_games": 61,
+  "base_games": 910,
   "enough": true,
   "rating": {
-   "before": 1360,
-   "now": 1516,
-   "base_start": 1439
+   "before": 1400,
+   "now": 1524,
+   "base_start": 1446
   },
   "metrics": [
    {
@@ -1614,7 +1614,7 @@
     "unit": "",
     "better": "lower",
     "base": 1.11,
-    "recent": 0.91,
+    "recent": 0.85,
     "trend": "better"
    },
    {
@@ -1622,17 +1622,17 @@
     "name": "Taş bırakma (100 oyunda)",
     "unit": "",
     "better": "lower",
-    "base": 35.3,
-    "recent": 33.8,
-    "trend": "same"
+    "base": 35.4,
+    "recent": 32.8,
+    "trend": "better"
    },
    {
     "key": "unpunished_100",
     "name": "Rakibin hatasını cezalandırmama (100 oyunda)",
     "unit": "",
     "better": "lower",
-    "base": 41.9,
-    "recent": 35.4,
+    "base": 42.2,
+    "recent": 34.4,
     "trend": "better"
    },
    {
@@ -1641,18 +1641,18 @@
     "unit": "%",
     "better": "higher",
     "base": 78.3,
-    "recent": 83.7,
+    "recent": 83.3,
     "trend": "better",
-    "base_n": 506,
-    "recent_n": 43
+    "base_n": 508,
+    "recent_n": 42
    },
    {
     "key": "score",
     "name": "Puan oranı",
     "unit": "%",
     "better": "higher",
-    "base": 49.5,
-    "recent": 63.1,
+    "base": 49.7,
+    "recent": 62.3,
     "trend": "better"
    },
    {
@@ -1670,7 +1670,7 @@
     "unit": "sn",
     "better": null,
     "base": 9.7,
-    "recent": 9.9,
+    "recent": 10.0,
     "trend": null
    },
    {
@@ -1678,20 +1678,20 @@
     "name": "Oyun sonunda kalan süre (medyan)",
     "unit": "sn",
     "better": null,
-    "base": 385,
-    "recent": 382,
+    "base": 384,
+    "recent": 383,
     "trend": null
    }
   ],
   "weekly": [
    {
     "week": "2026-W28",
-    "games": 31,
-    "accuracy": 85.5,
-    "blunders_pg": 1.58,
-    "hanging_100": 54.8,
-    "unpunished_100": 58.1,
-    "score": 45.2,
+    "games": 30,
+    "accuracy": 85.7,
+    "blunders_pg": 1.6,
+    "hanging_100": 56.7,
+    "unpunished_100": 60.0,
+    "score": 46.7,
     "timeout_100": 0.0,
     "rating_end": 1422
    },
@@ -1906,14 +1906,14 @@
    },
    {
     "week": "2026-W48",
-    "games": 36,
-    "accuracy": 88.3,
+    "games": 37,
+    "accuracy": 88.2,
     "blunders_pg": 0.97,
-    "hanging_100": 50.0,
-    "unpunished_100": 27.8,
-    "score": 52.8,
+    "hanging_100": 48.6,
+    "unpunished_100": 32.4,
+    "score": 54.1,
     "timeout_100": 0.0,
-    "rating_end": 1516
+    "rating_end": 1524
    }
   ]
  },
@@ -1930,8 +1930,8 @@
     "motif": "unpunished",
     "title": "Rakibin hatasını cezalandırma",
     "tip": "Rakip her hamle yaptığında 'Bu hamle neyi korumasız bıraktı?' diye sor.",
-    "count": 344,
-    "per_100": 34.4
+    "count": 346,
+    "per_100": 34.6
    },
    {
     "motif": "wasted_advantage",
