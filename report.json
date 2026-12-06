@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:01:08",
+ "generated": "2026-12-06T23:02:02",
  "games": 1000,
  "total_games": 1000,
  "username": "a_karakaya",
@@ -7,50 +7,50 @@
  "main_time_control": "600",
  "main_time_class": "rapid",
  "results": {
-  "white": {
-   "win": 242,
-   "loss": 226,
-   "draw": 33
+  "black": {
+   "loss": 243,
+   "win": 240,
+   "draw": 18
   },
   "all": {
-   "win": 481,
-   "loss": 468,
-   "draw": 51
+   "loss": 466,
+   "win": 484,
+   "draw": 50
   },
-  "black": {
-   "win": 239,
-   "loss": 242,
-   "draw": 18
+  "white": {
+   "win": 244,
+   "draw": 32,
+   "loss": 223
   }
  },
  "avg_accuracy": 87.4,
  "per_game": {
   "inaccuracy": 2.07,
-  "mistake": 0.82,
-  "blunder": 1.09
+  "mistake": 0.81,
+  "blunder": 1.08
  },
- "missed_per_game": 0.6,
+ "missed_per_game": 0.59,
  "phases": {
   "opening": {
    "moves": 11898,
-   "accuracy": 88.5,
+   "accuracy": 88.6,
    "blunder_rate": 1.6,
    "mistake_rate": 1.7,
-   "share_of_blunders": 17.5
+   "share_of_blunders": 17.4
   },
   "middlegame": {
-   "moves": 14161,
-   "accuracy": 84.8,
-   "blunder_rate": 4.6,
+   "moves": 14151,
+   "accuracy": 84.9,
+   "blunder_rate": 4.5,
    "mistake_rate": 3.2,
-   "share_of_blunders": 59.3
+   "share_of_blunders": 59.2
   },
   "endgame": {
-   "moves": 10043,
+   "moves": 10026,
    "accuracy": 91.6,
    "blunder_rate": 2.5,
    "mistake_rate": 1.6,
-   "share_of_blunders": 23.2
+   "share_of_blunders": 23.3
   }
  },
  "clock_buckets": [
@@ -62,25 +62,25 @@
   },
   {
    "bucket": "30 sn-1 dk",
-   "moves": 364,
-   "accuracy": 92.0,
+   "moves": 373,
+   "accuracy": 92.1,
    "blunder_rate": 1.6
   },
   {
    "bucket": "1 dk-3 dk",
-   "moves": 1239,
+   "moves": 1255,
    "accuracy": 91.7,
-   "blunder_rate": 3.1
+   "blunder_rate": 3.2
   },
   {
    "bucket": "3 dk-6 dk",
-   "moves": 6382,
+   "moves": 6363,
    "accuracy": 90.5,
    "blunder_rate": 3.2
   },
   {
    "bucket": "6 dk+",
-   "moves": 27814,
+   "moves": 27781,
    "accuracy": 87.1,
    "blunder_rate": 3.0
   }
@@ -88,51 +88,51 @@
  "think_time": [
   {
    "bucket": "<3 sn",
-   "moves": 9581,
+   "moves": 9548,
    "blunder_rate": 2.5,
    "mistake_rate": 1.4
   },
   {
    "bucket": "3 sn-10 sn",
-   "moves": 8791,
+   "moves": 8786,
    "blunder_rate": 3.8,
-   "mistake_rate": 2.8
+   "mistake_rate": 2.7
   },
   {
    "bucket": "10 sn-30 sn",
-   "moves": 4917,
-   "blunder_rate": 5.5,
+   "moves": 4927,
+   "blunder_rate": 5.4,
    "mistake_rate": 4.0
   },
   {
    "bucket": "30 sn-1 dk",
-   "moves": 772,
-   "blunder_rate": 6.6,
+   "moves": 771,
+   "blunder_rate": 6.4,
    "mistake_rate": 4.0
   },
   {
    "bucket": "1 dk+",
-   "moves": 143,
-   "blunder_rate": 5.6,
-   "mistake_rate": 8.4
+   "moves": 145,
+   "blunder_rate": 5.5,
+   "mistake_rate": 9.0
   }
  ],
  "timeout_losses": 13,
  "conversion": {
-  "winning_games": 568,
-  "won": 447,
-  "drawn": 27,
-  "lost": 94,
+  "winning_games": 571,
+  "won": 450,
+  "drawn": 26,
+  "lost": 95,
   "lost_on_time": 7,
-  "rate": 78.7
+  "rate": 78.8
  },
  "comeback": {
-  "losing_games": 688,
-  "saved": 226,
-  "rate": 32.8
+  "losing_games": 683,
+  "saved": 223,
+  "rate": 32.7
  },
  "loss_reasons": {
-  "terk": 366,
+  "terk": 364,
   "mat": 88,
   "süre": 13,
   "bırakma": 1
@@ -146,7 +146,7 @@
   {
    "bucket": "±100",
    "games": 999,
-   "score": 50.6
+   "score": 50.9
   }
  ],
  "openings": [
@@ -163,42 +163,42 @@
   {
    "color": "white",
    "opening": "Giuoco Piano Game",
-   "games": 82,
-   "score": 59.8,
-   "win": 47,
-   "loss": 31,
-   "accuracy": 88.2,
-   "opening_blunders_per_game": 0.26
+   "games": 83,
+   "score": 61.4,
+   "win": 49,
+   "loss": 30,
+   "accuracy": 88.5,
+   "opening_blunders_per_game": 0.25
   },
   {
    "color": "black",
    "opening": "Queens Pawn Opening",
-   "games": 80,
-   "score": 50.6,
-   "win": 39,
+   "games": 81,
+   "score": 51.2,
+   "win": 40,
    "loss": 38,
-   "accuracy": 88.5,
+   "accuracy": 88.6,
    "opening_blunders_per_game": 0.28
   },
   {
    "color": "black",
    "opening": "Italian Game",
-   "games": 71,
-   "score": 38.0,
+   "games": 72,
+   "score": 37.5,
    "win": 27,
-   "loss": 44,
-   "accuracy": 87.2,
-   "opening_blunders_per_game": 0.56
+   "loss": 45,
+   "accuracy": 87.0,
+   "opening_blunders_per_game": 0.57
   },
   {
    "color": "white",
    "opening": "Sicilian Defense",
-   "games": 52,
-   "score": 54.8,
-   "win": 26,
+   "games": 51,
+   "score": 53.9,
+   "win": 25,
    "loss": 21,
-   "accuracy": 86.6,
-   "opening_blunders_per_game": 0.73
+   "accuracy": 86.7,
+   "opening_blunders_per_game": 0.75
   },
   {
    "color": "black",
@@ -233,22 +233,22 @@
   {
    "color": "white",
    "opening": "French Defense",
-   "games": 39,
-   "score": 43.6,
+   "games": 38,
+   "score": 44.7,
    "win": 16,
-   "loss": 21,
+   "loss": 20,
    "accuracy": 86.8,
-   "opening_blunders_per_game": 0.44
+   "opening_blunders_per_game": 0.45
   },
   {
    "color": "white",
    "opening": "Philidor Defense",
-   "games": 32,
-   "score": 42.2,
-   "win": 11,
+   "games": 33,
+   "score": 43.9,
+   "win": 12,
    "loss": 16,
-   "accuracy": 86.8,
-   "opening_blunders_per_game": 0.44
+   "accuracy": 86.9,
+   "opening_blunders_per_game": 0.42
   },
   {
    "color": "black",
@@ -273,42 +273,42 @@
   {
    "color": "black",
    "opening": "Bishops Opening Berlin Defense",
-   "games": 27,
-   "score": 57.4,
+   "games": 26,
+   "score": 59.6,
    "win": 15,
-   "loss": 11,
-   "accuracy": 89.3,
-   "opening_blunders_per_game": 0.48
+   "loss": 10,
+   "accuracy": 89.2,
+   "opening_blunders_per_game": 0.42
   },
   {
    "color": "black",
    "opening": "Ruy Lopez Opening Old Steinitz Defense",
-   "games": 24,
-   "score": 47.9,
-   "win": 11,
-   "loss": 12,
-   "accuracy": 88.4,
-   "opening_blunders_per_game": 0.21
-  },
-  {
-   "color": "white",
-   "opening": "Pirc Defense",
-   "games": 22,
+   "games": 25,
    "score": 50.0,
-   "win": 11,
-   "loss": 11,
-   "accuracy": 87.8,
-   "opening_blunders_per_game": 0.18
+   "win": 12,
+   "loss": 12,
+   "accuracy": 88.3,
+   "opening_blunders_per_game": 0.2
   },
   {
    "color": "black",
    "opening": "Queens Gambit Declined Marshall Defense",
-   "games": 22,
-   "score": 65.9,
-   "win": 14,
+   "games": 23,
+   "score": 67.4,
+   "win": 15,
    "loss": 7,
-   "accuracy": 86.3,
-   "opening_blunders_per_game": 0.55
+   "accuracy": 86.5,
+   "opening_blunders_per_game": 0.52
+  },
+  {
+   "color": "white",
+   "opening": "Pirc Defense",
+   "games": 21,
+   "score": 52.4,
+   "win": 11,
+   "loss": 10,
+   "accuracy": 87.7,
+   "opening_blunders_per_game": 0.19
   },
   {
    "color": "black",
@@ -333,12 +333,12 @@
   {
    "color": "white",
    "opening": "Kings Pawn Opening",
-   "games": 14,
-   "score": 35.7,
+   "games": 13,
+   "score": 34.6,
    "win": 4,
    "loss": 8,
-   "accuracy": 87.1,
-   "opening_blunders_per_game": 0.64
+   "accuracy": 87.3,
+   "opening_blunders_per_game": 0.69
   },
   {
    "color": "white",
@@ -372,13 +372,13 @@
   },
   {
    "color": "black",
-   "opening": "English Opening",
-   "games": 9,
-   "score": 55.6,
-   "win": 5,
-   "loss": 4,
-   "accuracy": 86.0,
-   "opening_blunders_per_game": 0.67
+   "opening": "Ponziani Opening",
+   "games": 10,
+   "score": 30.0,
+   "win": 3,
+   "loss": 7,
+   "accuracy": 88.2,
+   "opening_blunders_per_game": 0.7
   },
   {
    "color": "white",
@@ -392,16 +392,6 @@
   },
   {
    "color": "black",
-   "opening": "Ponziani Opening",
-   "games": 9,
-   "score": 33.3,
-   "win": 3,
-   "loss": 6,
-   "accuracy": 88.4,
-   "opening_blunders_per_game": 0.78
-  },
-  {
-   "color": "black",
    "opening": "Vienna Game Anderssen Defense",
    "games": 9,
    "score": 88.9,
@@ -409,6 +399,16 @@
    "loss": 1,
    "accuracy": 89.4,
    "opening_blunders_per_game": 0.22
+  },
+  {
+   "color": "black",
+   "opening": "English Opening",
+   "games": 8,
+   "score": 50.0,
+   "win": 4,
+   "loss": 4,
+   "accuracy": 85.7,
+   "opening_blunders_per_game": 0.62
   },
   {
    "color": "white",
@@ -424,11 +424,11 @@
  "monthly": [
   {
    "month": "2026-07",
-   "games": 153,
+   "games": 144,
    "rating_end": 1423,
-   "accuracy": 87.5,
+   "accuracy": 87.7,
    "score": 49.3,
-   "blunders_per_game": 1.18
+   "blunders_per_game": 1.13
   },
   {
    "month": "2026-08",
@@ -456,11 +456,19 @@
   },
   {
    "month": "2026-11",
-   "games": 141,
-   "rating_end": 1524,
-   "accuracy": 87.9,
+   "games": 143,
+   "rating_end": 1523,
+   "accuracy": 88.0,
    "score": 52.1,
    "blunders_per_game": 1.11
+  },
+  {
+   "month": "2026-12",
+   "games": 7,
+   "rating_end": 1564,
+   "accuracy": 88.4,
+   "score": 85.7,
+   "blunders_per_game": 0.71
   }
  ],
  "worst_blunders": [
@@ -979,18 +987,18 @@
   {
    "motif": "hanging",
    "name": "Taş bıraktı",
-   "count": 354,
-   "per_100": 35.4,
-   "in_lost_games": 194,
-   "cost": 14256
+   "count": 349,
+   "per_100": 34.9,
+   "in_lost_games": 193,
+   "cost": 14080
   },
   {
    "motif": "unpunished",
    "name": "Rakibin hatasını cezalandırmadı",
-   "count": 346,
-   "per_100": 34.6,
-   "in_lost_games": 124,
-   "cost": 12122
+   "count": 341,
+   "per_100": 34.1,
+   "in_lost_games": 123,
+   "cost": 11877
   },
   {
    "motif": "wasted_advantage",
@@ -998,63 +1006,63 @@
    "count": 302,
    "per_100": 30.2,
    "in_lost_games": 82,
-   "cost": 10430
+   "cost": 10420
   },
   {
    "motif": "allowed_tactic",
    "name": "Rakibin tehdidini / kombinezonunu görmedi",
-   "count": 231,
-   "per_100": 23.1,
-   "in_lost_games": 128,
-   "cost": 8814
+   "count": 229,
+   "per_100": 22.9,
+   "in_lost_games": 127,
+   "cost": 8731
   },
   {
    "motif": "positional",
    "name": "Pozisyonel / uzun vadeli hata",
-   "count": 329,
-   "per_100": 32.9,
-   "in_lost_games": 147,
-   "cost": 7989
+   "count": 323,
+   "per_100": 32.3,
+   "in_lost_games": 146,
+   "cost": 7828
   },
   {
    "motif": "allowed_fork",
    "name": "Çatala yakalandı",
-   "count": 110,
-   "per_100": 11.0,
-   "in_lost_games": 63,
-   "cost": 4266
+   "count": 109,
+   "per_100": 10.9,
+   "in_lost_games": 62,
+   "cost": 4234
   },
   {
    "motif": "missed_capture",
    "name": "Bedava taşı almadı",
-   "count": 72,
-   "per_100": 7.2,
-   "in_lost_games": 37,
-   "cost": 3147
+   "count": 70,
+   "per_100": 7.0,
+   "in_lost_games": 36,
+   "cost": 3014
   },
   {
    "motif": "allowed_mate",
    "name": "Mat tehdidini görmedi",
-   "count": 58,
-   "per_100": 5.8,
-   "in_lost_games": 40,
-   "cost": 2967
+   "count": 59,
+   "per_100": 5.9,
+   "in_lost_games": 41,
+   "cost": 3014
+  },
+  {
+   "motif": "missed_mate",
+   "name": "Matı kaçırdı",
+   "count": 28,
+   "per_100": 2.8,
+   "in_lost_games": 12,
+   "cost": 1688
   },
   {
    "motif": "missed_fork",
    "name": "Çatalı kaçırdı",
    "count": 38,
    "per_100": 3.8,
-   "in_lost_games": 21,
-   "cost": 1694
-  },
-  {
-   "motif": "missed_mate",
-   "name": "Matı kaçırdı",
-   "count": 27,
-   "per_100": 2.7,
-   "in_lost_games": 11,
-   "cost": 1641
+   "in_lost_games": 20,
+   "cost": 1679
   },
   {
    "motif": "allowed_pin",
@@ -1067,10 +1075,10 @@
   {
    "motif": "missed_pin",
    "name": "Açmazı kaçırdı",
-   "count": 13,
-   "per_100": 1.3,
-   "in_lost_games": 6,
-   "cost": 524
+   "count": 14,
+   "per_100": 1.4,
+   "in_lost_games": 7,
+   "cost": 600
   }
  ],
  "opening_mistakes": [
@@ -1129,12 +1137,12 @@
    "fen": "r1bqkbnr/pppp1pp1/7p/8/2BQP3/8/PPP2PPP/RNB1K2R b KQkq - 0 6",
    "color": "black",
    "opening": "Italian Game",
-   "times": 19,
+   "times": 20,
    "played": {
-    "c5": 19
+    "c5": 20
    },
    "usual": "c5",
-   "usual_count": 19,
+   "usual_count": 20,
    "usual_drop": 13.1,
    "best": "Ne7",
    "best_uci": "g8e7",
@@ -1145,9 +1153,9 @@
    "results": {
     "win": 7,
     "draw": 0,
-    "loss": 12
+    "loss": 13
    },
-   "cost": 249.4,
+   "cost": 261.6,
    "game": "https://www.chess.com/game/live/187125443590"
   },
   {
@@ -1204,13 +1212,13 @@
    "fen": "r1bqkbnr/pppp1pp1/2n4p/8/2BNP3/8/PPP2PPP/RNBQK2R b KQkq - 0 5",
    "color": "black",
    "opening": "Italian Game",
-   "times": 19,
+   "times": 20,
    "played": {
-    "Nxd4": 19
+    "Nxd4": 20
    },
    "usual": "Nxd4",
-   "usual_count": 19,
-   "usual_drop": 6.1,
+   "usual_count": 20,
+   "usual_drop": 6.2,
    "best": "Nf6",
    "best_uci": "g8f6",
    "pv": "5...Nf6 6. Nxc6 bxc6 7. Nc3 d6 8. Bf4 Nd7 9. Qf3",
@@ -1220,9 +1228,9 @@
    "results": {
     "win": 7,
     "draw": 0,
-    "loss": 12
+    "loss": 13
    },
-   "cost": 115.7,
+   "cost": 123.4,
    "game": "https://www.chess.com/game/live/187125443590"
   },
   {
@@ -1251,6 +1259,32 @@
    "game": "https://www.chess.com/game/live/184267909592"
   },
   {
+   "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 2 3",
+   "color": "black",
+   "opening": "Queens Gambit Declined Marshall Defense",
+   "times": 23,
+   "played": {
+    "Bf5": 18,
+    "e6": 5
+   },
+   "usual": "Bf5",
+   "usual_count": 18,
+   "usual_drop": 5.4,
+   "best": "dxc4",
+   "best_uci": "d5c4",
+   "pv": "3...dxc4 4. e3 a6 5. Bxc4 e6 6. Bd3 c5 7. Nf3",
+   "win_before": 49.3,
+   "line": "1. d4 d5 2. c4 Nf6 3. Nc3",
+   "ply": 6,
+   "results": {
+    "win": 18,
+    "draw": 1,
+    "loss": 4
+   },
+   "cost": 96.5,
+   "game": "https://www.chess.com/game/live/186981061940"
+  },
+  {
    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq - 0 2",
    "color": "black",
    "opening": "Kings Gambit Declined Queens Knight Defense",
@@ -1276,41 +1310,14 @@
    "game": "https://www.chess.com/game/live/186670019214"
   },
   {
-   "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 2 3",
-   "color": "black",
-   "opening": "Queens Gambit Declined Marshall Defense",
-   "times": 22,
-   "played": {
-    "Bf5": 17,
-    "e6": 5
-   },
-   "usual": "Bf5",
-   "usual_count": 17,
-   "usual_drop": 5.3,
-   "best": "dxc4",
-   "best_uci": "d5c4",
-   "pv": "3...dxc4 4. e3 a6 5. Bxc4 e6 6. Bd3 c5 7. Nf3",
-   "win_before": 49.3,
-   "line": "1. d4 d5 2. c4 Nf6 3. Nc3",
-   "ply": 6,
-   "results": {
-    "win": 17,
-    "draw": 1,
-    "loss": 4
-   },
-   "cost": 89.6,
-   "game": "https://www.chess.com/game/live/186981061940"
-  },
-  {
    "fen": "r1bqkbnr/ppp2ppp/2np4/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 4",
    "color": "black",
    "opening": "Ruy Lopez Opening Old Steinitz Defense",
-   "times": 10,
+   "times": 9,
    "played": {
     "Bg4": 2,
     "a6": 6,
-    "Bd7": 1,
-    "Nf6": 1
+    "Bd7": 1
    },
    "usual": "a6",
    "usual_count": 6,
@@ -1322,7 +1329,7 @@
    "line": "1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. d4",
    "ply": 8,
    "results": {
-    "win": 7,
+    "win": 6,
     "draw": 0,
     "loss": 3
    },
@@ -1589,14 +1596,14 @@
  "progress": {
   "time_control": "600",
   "recent_days": 14,
-  "recent_label": "16 Kas – 29 Kas",
-  "recent_games": 61,
-  "base_games": 910,
+  "recent_label": "23 Kas – 6 Ara",
+  "recent_games": 46,
+  "base_games": 925,
   "enough": true,
   "rating": {
-   "before": 1400,
-   "now": 1524,
-   "base_start": 1446
+   "before": 1479,
+   "now": 1564,
+   "base_start": 1429
   },
   "metrics": [
    {
@@ -1604,17 +1611,17 @@
     "name": "Ortalama isabet",
     "unit": "%",
     "better": "higher",
-    "base": 87.3,
-    "recent": 88.6,
-    "trend": "better"
+    "base": 87.4,
+    "recent": 88.3,
+    "trend": "same"
    },
    {
     "key": "blunders_pg",
     "name": "Oyun başına büyük hata",
     "unit": "",
     "better": "lower",
-    "base": 1.11,
-    "recent": 0.85,
+    "base": 1.09,
+    "recent": 0.93,
     "trend": "better"
    },
    {
@@ -1622,17 +1629,17 @@
     "name": "Taş bırakma (100 oyunda)",
     "unit": "",
     "better": "lower",
-    "base": 35.4,
-    "recent": 32.8,
-    "trend": "better"
+    "base": 34.4,
+    "recent": 41.3,
+    "trend": "worse"
    },
    {
     "key": "unpunished_100",
     "name": "Rakibin hatasını cezalandırmama (100 oyunda)",
     "unit": "",
     "better": "lower",
-    "base": 42.2,
-    "recent": 34.4,
+    "base": 41.7,
+    "recent": 26.1,
     "trend": "better"
    },
    {
@@ -1640,19 +1647,19 @@
     "name": "Kazanılmış oyunu çevirme",
     "unit": "%",
     "better": "higher",
-    "base": 78.3,
-    "recent": 83.3,
-    "trend": "better",
-    "base_n": 508,
-    "recent_n": 42
+    "base": 78.9,
+    "recent": 78.1,
+    "trend": "same",
+    "base_n": 521,
+    "recent_n": 32
    },
    {
     "key": "score",
     "name": "Puan oranı",
     "unit": "%",
     "better": "higher",
-    "base": 49.7,
-    "recent": 62.3,
+    "base": 50.4,
+    "recent": 58.7,
     "trend": "better"
    },
    {
@@ -1670,7 +1677,7 @@
     "unit": "sn",
     "better": null,
     "base": 9.7,
-    "recent": 10.0,
+    "recent": 10.8,
     "trend": null
    },
    {
@@ -1679,19 +1686,19 @@
     "unit": "sn",
     "better": null,
     "base": 384,
-    "recent": 383,
+    "recent": 381,
     "trend": null
    }
   ],
   "weekly": [
    {
     "week": "2026-W28",
-    "games": 30,
-    "accuracy": 85.7,
-    "blunders_pg": 1.6,
-    "hanging_100": 56.7,
-    "unpunished_100": 60.0,
-    "score": 46.7,
+    "games": 21,
+    "accuracy": 86.4,
+    "blunders_pg": 1.48,
+    "hanging_100": 52.4,
+    "unpunished_100": 52.4,
+    "score": 45.2,
     "timeout_100": 0.0,
     "rating_end": 1422
    },
@@ -1914,6 +1921,17 @@
     "score": 54.1,
     "timeout_100": 0.0,
     "rating_end": 1524
+   },
+   {
+    "week": "2026-W49",
+    "games": 9,
+    "accuracy": 88.5,
+    "blunders_pg": 0.78,
+    "hanging_100": 11.1,
+    "unpunished_100": 0.0,
+    "score": 77.8,
+    "timeout_100": 0.0,
+    "rating_end": 1564
    }
   ]
  },
@@ -1923,15 +1941,15 @@
     "motif": "hanging",
     "title": "Taş güvenliği",
     "tip": "Her hamleden önce iki soru: 'Hangi taşım korumasız?' ve 'Rakibin son hamlesi neye saldırıyor?'",
-    "count": 354,
-    "per_100": 35.4
+    "count": 349,
+    "per_100": 34.9
    },
    {
     "motif": "unpunished",
     "title": "Rakibin hatasını cezalandırma",
     "tip": "Rakip her hamle yaptığında 'Bu hamle neyi korumasız bıraktı?' diye sor.",
-    "count": 346,
-    "per_100": 34.6
+    "count": 341,
+    "per_100": 34.1
    },
    {
     "motif": "wasted_advantage",
@@ -1945,12 +1963,12 @@
    {
     "color": "black",
     "opening": "Italian Game",
-    "games": 71,
-    "score": 38.0,
+    "games": 72,
+    "score": 37.5,
     "win": 27,
-    "loss": 44,
-    "accuracy": 87.2,
-    "opening_blunders_per_game": 0.56
+    "loss": 45,
+    "accuracy": 87.0,
+    "opening_blunders_per_game": 0.57
    },
    {
     "color": "black",
